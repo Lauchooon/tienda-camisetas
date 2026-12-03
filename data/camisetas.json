@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Camiseta Argentina Titular",
+    "categoryId": "selecciones",
+    "price": 44.99,
+    "image": "assets/img/argentina.svg",
+    "description": "Camiseta a bastones celestes y blancos, tela liviana de secado rápido."
+  },
+  {
+    "id": 2,
+    "title": "Camiseta Brasil Titular",
+    "categoryId": "selecciones",
+    "price": 39.99,
+    "image": "assets/img/brasil.svg",
+    "description": "Clásica amarilla con vivos verdes, confeccionada en poliéster respirable."
+  },
+  {
+    "id": 3,
+    "title": "Camiseta Francia Titular",
+    "categoryId": "selecciones",
+    "price": 39.99,
+    "image": "assets/img/francia.svg",
+    "description": "Azul profundo con detalles rojos, corte regular y costuras reforzadas."
+  },
+  {
+    "id": 4,
+    "title": "Camiseta Barcelona Titular",
+    "categoryId": "clubes-europeos",
+    "price": 42.99,
+    "image": "assets/img/blaugrana.svg",
+    "description": "Bastones azules y grana, tejido elástico que acompaña cada movimiento."
+  },
+  {
+    "id": 5,
+    "title": "Camiseta Real Madrid Titular",
+    "categoryId": "clubes-europeos",
+    "price": 42.99,
+    "image": "assets/img/blanca.svg",
+    "description": "Blanca con vivos dorados, tela suave con ventilación lateral."
+  },
+  {
+    "id": 6,
+    "title": "Camiseta Milan Titular",
+    "categoryId": "clubes-europeos",
+    "price": 36.99,
+    "image": "assets/img/milan.svg",
+    "description": "Bastones rojos y negros de estilo italiano, ideal para la cancha o la calle."
+  },
+  {
+    "id": 7,
+    "title": "Camiseta Retro Argentina 1986 Suplente",
+    "categoryId": "retro",
+    "price": 34.99,
+    "image": "assets/img/retro-86.svg",
+    "description": "Réplica inspirada en la época, en azul con detalles plateados."
+  },
+  {
+    "id": 8,
+    "title": "Camiseta Retro Napoli 1987",
+    "categoryId": "retro",
+    "price": 34.99,
+    "image": "assets/img/retro-napoli.svg",
+    "description": "Celeste de corte clásico con cuello en contraste, inspirada en los años ochenta."
+  },
+  {
+    "id": 9,
+    "title": "Camiseta Retro Países Bajos 1974",
+    "categoryId": "retro",
+    "price": 32.99,
+    "image": "assets/img/retro-holanda.svg",
+    "description": "Naranja de inspiración setentista, con puños y cuello negros."
+  }
+]
